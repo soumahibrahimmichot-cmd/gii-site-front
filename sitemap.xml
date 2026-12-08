@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>http://127.0.0.1:8765</loc></url>
+    <url><loc>http://127.0.0.1:8765/a-propos</loc></url>
+    <url><loc>http://127.0.0.1:8765/activites</loc></url>
+    <url><loc>http://127.0.0.1:8765/boutique</loc></url>
+    <url><loc>http://127.0.0.1:8765/devis</loc></url>
+    <url><loc>http://127.0.0.1:8765/contact</loc></url>
+    <url><loc>http://127.0.0.1:8765/mentions-legales</loc></url>
+    <url><loc>http://127.0.0.1:8765/politique-de-confidentialite</loc></url>
+    <url><loc>http://127.0.0.1:8765/conditions-de-vente</loc></url>
+    <url><loc>http://127.0.0.1:8765/gerer-les-cookies</loc></url>
+    <url><loc>http://127.0.0.1:8765/activites/achat-vente-produits-agricoles</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/activites/exportation-tsr</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/activites/transformation-commercialisation</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/activites/exploitation-agricole</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/activites/commerce-general</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/activites/prestations-de-services</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/caoutchouc-naturel</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produits-agricoles</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produit/tsr-10</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produit/tsr-20</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produit/fonds-de-tasse-dhevea</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produit/feves-de-cacao</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produit/noix-de-cajou-brutes</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>http://127.0.0.1:8765/boutique/produit/cafe-vert</loc><lastmod>2026-12-04</lastmod></url>
+</urlset>

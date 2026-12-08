@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head><meta name="robots" content="noindex"><script>
+(function(){var B='/gii-site-front';
+// adresses construites en JavaScript : on les replace sous le dossier du site
+function fix(u){return u&&u[0]==='/'&&u[1]!=='/'&&u!==B&&u.indexOf(B+'/')!==0?B+u:u;}
+function node(n){if(n.nodeType!==1)return;['src','poster'].forEach(function(k){var v=n.getAttribute(k),f=fix(v);if(v&&f!==v)n.setAttribute(k,f);});
+var s=n.getAttribute('srcset');if(s){var f=s.split(',').map(function(x){return fix(x.trim())}).join(', ');if(f!==s.trim())n.setAttribute('srcset',f);}
+var c=n.getAttribute('style');if(c&&c.indexOf('url(')>-1){var g=c.replace(/url\((["']?)(\/[^)"']*)/g,function(m,q,u){return 'url('+q+fix(u)});if(g!==c)n.setAttribute('style',g);}}
+new MutationObserver(function(l){l.forEach(function(m){if(m.type==='attributes')node(m.target);else m.addedNodes.forEach(function(n){node(n);if(n.querySelectorAll)n.querySelectorAll('[src],[srcset],[style],[poster]').forEach(node);});});})
+.observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['src','srcset','style','poster']});
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank'||e.ctrlKey||e.metaKey)return;
+var h=a.getAttribute('href');if(!h||h[0]!=='/'||h[1]==='/')return;e.preventDefault();e.stopImmediatePropagation();
+location.href=(h===B||h.indexOf(B+'/')===0)?h:B+h;},true);
+addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();alert('Version de démonstration : ce formulaire n\u2019envoie rien.');},true);
+})();
+</script>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+                    <link rel="icon" href="/gii-site-front/favicon-32.png" type="image/png">
+            <link rel="apple-touch-icon" href="/gii-site-front/apple-touch-icon.png">
+                <meta name="theme-color" content="#021568">
+        <title>Caoutchouc naturel TSR 10 et TSR 20 · Global Group Industry International, Abidjan</title>
+                    <meta name="description" content="Achat, vente, transformation et exportation de produits agricoles, dont le caoutchouc naturel TSR 10 et TSR 20. Abidjan, Marcory.">
+                            <link rel="canonical" href="/gii-site-front">
+            <meta property="og:type" content="website">
+            <meta property="og:site_name" content="Global Group Industry International">
+            <meta property="og:locale" content="fr_FR">
+            <meta property="og:title" content="Caoutchouc naturel TSR 10 et TSR 20 · Global Group Industry International, Abidjan">
+                            <meta property="og:description" content="Achat, vente, transformation et exportation de produits agricoles, dont le caoutchouc naturel TSR 10 et TSR 20. Abidjan, Marcory.">
+                        <meta property="og:url" content="/gii-site-front">
+            <meta property="og:image" content="/gii-site-front/images/logo-gii.jpg">
+            <meta name="twitter:card" content="summary_large_image">
+                <link rel="preload" as="style" href="/gii-site-front/build/assets/public-BiEDHLP5.css" nonce="bQlI6ZYsTZIi004hFYvP7gzIfIwCCyB0YES37RGC" /><link rel="modulepreload" as="script" href="/gii-site-front/build/assets/public-DjAy9oK7.js" nonce="bQlI6ZYsTZIi004hFYvP7gzIfIwCCyB0YES37RGC" /><link rel="stylesheet" href="/gii-site-front/build/assets/public-BiEDHLP5.css" nonce="bQlI6ZYsTZIi004hFYvP7gzIfIwCCyB0YES37RGC" /><script type="module" src="/gii-site-front/build/assets/public-DjAy9oK7.js" nonce="bQlI6ZYsTZIi004hFYvP7gzIfIwCCyB0YES37RGC"></script>
+<script nonce="bQlI6ZYsTZIi004hFYvP7gzIfIwCCyB0YES37RGC">
+     window.addEventListener('load', () => window.setTimeout(() => {
+        const makeLink = (asset) => {
+            const link = document.createElement('link')
+
+            Object.keys(asset).forEach((attribute) => {
+                link.setAttribute(attribute, asset[attribute])
+            })
+
+            return link
+        }
+
+        const loadNext = (assets, count) => window.setTimeout(() => {
+            if (count > assets.length) {
+                count = assets.length
+
+                if (count === 0) {
+                    return
+                }
+            }
+
+            const fragment = new DocumentFragment
+
+            while (count > 0) {
+                const link = makeLink(assets.shift())
+                fragment.append(link)
+                count--
+
+                if (assets.length) {
+                    link.onload = () => loadNext(assets, 1)
+                    link.onerror = () => loadNext(assets, 1)
+                }
+            }
+
+            document.head.append(fragment)
+        })
+
+        loadNext([], 3)
+    }))
+</script>    <script nonce="bQlI6ZYsTZIi004hFYvP7gzIfIwCCyB0YES37RGC" id="browser-logger-active">
+(function() {
+    const ENDPOINT = '/gii-site-front/_boost/browser-logs';
+    const logQueue = [];
+    let flushTimeout = null;
+    const captureTypes = ["error","warning","info","log","debug","table"];
+
+    console.log('🔍 Browser logger active (MCP server detected). Posting to: ' + ENDPOINT);
+
+    // Store original console methods
+    const originalConsole = {
+        log: console.log,
+        debug: console.debug,
+        info: console.info,
+        error: console.error,
+        warn: console.warn,
+        table: console.table
+    };
+
+    // Walk own enumerable keys so JSON.stringify cannot auto-invoke a proxy fake toJSON (e.g. Livewire's `$wire`) and fire a real request.
+    function toSafeValue(value, seen) {
+        if (value === null || typeof value !== 'object') {
+            return value;
+        }
+        if (value instanceof Error) {
+            return { name: value.name, message: value.message, stack: value.stack };
+        }
+        // Date has no own enumerable keys, so the walk below would collapse it to {}.
+        if (value instanceof Date) {
+            return value.toISOString();
+        }
+        if (seen.has(value)) {
+            return '[Circular]';
+        }
+        seen.add(value);
+        if (Array.isArray(value)) {
+            return value.map((item) => toSafeValue(item, seen));
+        }
+        const plain = {};
+        for (const key of Object.keys(value)) {
+            if (key === 'toJSON') continue;
+            try {
+                plain[key] = toSafeValue(value[key], seen);
+            } catch (e) {
+                plain[key] = '[Unreadable]';
+            }
+        }
+        return plain;
+    }
+
+    // Helper to safely stringify values
+    function safeStringify(obj) {
+        return JSON.stringify(toSafeValue(obj, new WeakSet()));
+    }
+
+    // Normalize log type for consistency (e.g., 'warn' to 'warning')
+    function normalizeType(type) {
+        return type === 'warn' ? 'warning' : type;
+    }
+
+    // Determine if a log type should be captured based on configured levels
+    function shouldCapture(type) {
+        return captureTypes.includes(normalizeType(type));
+    }
+
+    // Batch and send logs
+    function flushLogs() {
+        if (logQueue.length === 0) return;
+
+        const batch = logQueue.splice(0, logQueue.length);
+
+        fetch(ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: JSON.stringify({ logs: batch })
+        }).catch(err => {
+            // Silently fail to avoid infinite loops
+            originalConsole.error('Failed to send logs:', err);
+        });
+    }
+
+    // Debounced flush (100ms)
+    function scheduleFlush() {
+        if (flushTimeout) clearTimeout(flushTimeout);
+        flushTimeout = setTimeout(flushLogs, 100);
+    }
+
+    // Intercept console methods
+    ['log', 'debug', 'info', 'error', 'warn', 'table'].forEach(method => {
+        console[method] = function(...args) {
+            // Call original method
+            originalConsole[method].apply(console, args);
+
+            // Capture log data
+            try {
+                if (!shouldCapture(method)) {
+                    return;
+                }
+
+                logQueue.push({
+                    type: method,
+                    timestamp: new Date().toISOString(),
+                    data: args.map(arg => {
+                        try {
+                            return typeof arg === 'object' ? JSON.parse(safeStringify(arg)) : arg;
+                        } catch (e) {
+                            return String(arg);
+                        }
+                    }),
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            } catch (e) {
+                // Fail silently
+            }
+        };
+    });
+
+    // Global error handlers for uncaught errors
+    const originalOnError = window.onerror;
+    window.onerror = function boostErrorHandler(errorMsg, url, lineNumber, colNumber, error) {
+        try {
+            if (shouldCapture('error')) {
+                logQueue.push({
+                    type: 'uncaught_error',
+                    timestamp: new Date().toISOString(),
+                    data: [{
+                        message: errorMsg,
+                        filename: url,
+                        lineno: lineNumber,
+                        colno: colNumber,
+                        error: error ? {
+                            name: error.name,
+                            message: error.message,
+                            stack: error.stack
+                        } : null
+                    }],
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            }
+
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Call original handler if it exists
+        if (originalOnError && typeof originalOnError === 'function') {
+            return originalOnError(errorMsg, url, lineNumber, colNumber, error);
+        }
+
+        // Let the error continue to propagate
+        return false;
+    }
+    window.addEventListener('error', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'window_error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: event.message,
+                    filename: event.filename,
+                    lineno: event.lineno,
+                    colno: event.colno,
+                    error: event.error ? {
+                        name: event.error.name,
+                        message: event.error.message,
+                        stack: event.error.stack
+                    } : null
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the error continue to propagate
+        return false;
+    });
+    window.addEventListener('unhandledrejection', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: 'Unhandled Promise Rejection',
+                    reason: toSafeValue(event.reason, new WeakSet())
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the rejection continue to propagate
+        return false;
+    });
+
+    // Flush on page unload
+    window.addEventListener('beforeunload', () => {
+        if (logQueue.length > 0) {
+            navigator.sendBeacon(ENDPOINT, JSON.stringify({ logs: logQueue }));
+        }
+    });
+})();
+</script>
+</head>
+    <body class="bg-white font-sans text-encre antialiased" >
+        <a href="#contenu" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">Aller au contenu</a>
+                <div class="sur-nuit hidden bg-vert-fonce text-sm text-white md:block">
+    <div class="conteneur flex items-center justify-between gap-6">
+        <p class="flex min-h-11 items-center gap-2"><svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg>
+ Abidjan, Marcory Centre, rue Sassandra, non loin de l’église Sainte-Thérèse</p>
+        <div class="flex items-center gap-6">
+                                                                <a href="/gii-site-front/contact" class="flex min-h-11 items-center gap-2 hover:underline font-bold"><svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>
+ Nous écrire</a>
+                    </div>
+    </div>
+</div>
+<header class="sticky top-0 z-30 border-b border-trait bg-white shadow-sm">
+    <div class="conteneur flex min-h-20 items-center justify-between gap-2">
+        <a href="/gii-site-front" class="group flex min-h-11 shrink-0 items-center gap-2 sm:gap-3">
+    <span class="grid size-11 shrink-0 place-items-center rounded-full font-titre text-base font-extrabold tracking-tight bg-white ring-2 ring-or" aria-hidden="true">
+        <span><span class="text-vert-fonce">2</span><span class="text-nuit">GI</span></span>
+    </span>
+    <span class="font-titre leading-tight">
+        <span class="block text-[0.9375rem] font-extrabold sm:text-lg text-nuit">Global Group</span>
+        <span class="block text-[0.5625rem] font-bold tracking-wide uppercase sm:text-[0.6875rem] sm:tracking-wider text-vert-fonce">Industry International</span>
+    </span>
+</a>
+
+        <nav aria-label="Navigation principale" class="hidden lg:block">
+            <ul class="flex items-center gap-1">
+                <li><a href="/gii-site-front" class="flex min-h-11 items-center gap-1 rounded-full px-3.5 font-titre text-[0.9375rem] font-semibold text-encre hover:bg-brume hover:text-bleu aria-[current=page]:bg-brume aria-[current=page]:text-bleu"  aria-current="page" >Accueil</a></li>
+                <li class="relative">
+                    <details data-menu class="group">
+                        <summary class="flex min-h-11 items-center gap-1 rounded-full px-3.5 font-titre text-[0.9375rem] font-semibold text-encre hover:bg-brume hover:text-bleu aria-[current=page]:bg-brume aria-[current=page]:text-bleu cursor-pointer list-none ">
+                            Activités <svg class="size-5 shrink-0 size-4 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                        </summary>
+                        <ul class="carte absolute left-0 z-30 mt-2 w-80 p-2">
+                            <li><a href="/gii-site-front/activites" class="flex min-h-11 items-center rounded-sm px-3 font-bold text-nuit hover:bg-brume">Toutes nos activités</a></li>
+                                                            <li><a href="/gii-site-front/activites/achat-vente-produits-agricoles" class="flex min-h-11 items-center rounded-sm px-3 py-1 leading-snug hover:bg-brume">Achat et vente de produits agricoles</a></li>
+                                                            <li><a href="/gii-site-front/activites/exportation-tsr" class="flex min-h-11 items-center rounded-sm px-3 py-1 leading-snug hover:bg-brume">Exportation de caoutchouc TSR 10 et TSR 20</a></li>
+                                                            <li><a href="/gii-site-front/activites/transformation-commercialisation" class="flex min-h-11 items-center rounded-sm px-3 py-1 leading-snug hover:bg-brume">Transformation et commercialisation</a></li>
+                                                            <li><a href="/gii-site-front/activites/exploitation-agricole" class="flex min-h-11 items-center rounded-sm px-3 py-1 leading-snug hover:bg-brume">Exploitation agricole</a></li>
+                                                            <li><a href="/gii-site-front/activites/commerce-general" class="flex min-h-11 items-center rounded-sm px-3 py-1 leading-snug hover:bg-brume">Commerce général</a></li>
+                                                            <li><a href="/gii-site-front/activites/prestations-de-services" class="flex min-h-11 items-center rounded-sm px-3 py-1 leading-snug hover:bg-brume">Prestations de services</a></li>
+                                                    </ul>
+                    </details>
+                </li>
+                                    <li><a href="/gii-site-front/boutique" class="flex min-h-11 items-center gap-1 rounded-full px-3.5 font-titre text-[0.9375rem] font-semibold text-encre hover:bg-brume hover:text-bleu aria-[current=page]:bg-brume aria-[current=page]:text-bleu" >Boutique</a></li>
+                                    <li><a href="/gii-site-front/a-propos" class="flex min-h-11 items-center gap-1 rounded-full px-3.5 font-titre text-[0.9375rem] font-semibold text-encre hover:bg-brume hover:text-bleu aria-[current=page]:bg-brume aria-[current=page]:text-bleu" >À propos</a></li>
+                                    <li><a href="/gii-site-front/contact" class="flex min-h-11 items-center gap-1 rounded-full px-3.5 font-titre text-[0.9375rem] font-semibold text-encre hover:bg-brume hover:text-bleu aria-[current=page]:bg-brume aria-[current=page]:text-bleu" >Contact</a></li>
+                            </ul>
+        </nav>
+
+        <div class="flex items-center gap-1 sm:gap-3">
+            <a href="/gii-site-front/panier" class="relative grid size-11 place-items-center rounded-full bg-brume text-nuit hover:bg-or-pale" aria-label="Panier">
+                <svg class="size-5 shrink-0 size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h2l2.4 11h10.8l2-8H6.2M9 20h.01M17 20h.01"/></svg>
+                            </a>
+
+            <a href="/gii-site-front/devis" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-bleu bg-bleu text-white hover:border-nuit hover:bg-nuit max-sm:px-3 max-sm:text-sm max-[24rem]:hidden!"><span class="sm:hidden">Devis</span><span class="max-sm:hidden">Demander un devis</span></a>
+
+            <details data-menu class="lg:hidden">
+                <summary class="grid size-11 cursor-pointer list-none place-items-center rounded-full text-nuit" aria-label="Menu">
+                    <svg class="size-5 shrink-0 size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </summary>
+                <nav aria-label="Menu mobile" class="absolute inset-x-0 top-full z-30 max-h-[75vh] overflow-y-auto border-b-4 border-or bg-white py-2 shadow-flottant">
+                    <ul class="conteneur">
+                        <li><a href="/gii-site-front" class="flex min-h-12 items-center border-b border-trait font-bold text-nuit">Accueil</a></li>
+                        <li class="border-b border-trait">
+                            <details>
+                                <summary class="flex min-h-12 cursor-pointer list-none items-center justify-between font-bold text-nuit">Activités <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+</summary>
+                                <ul class="pb-2 pl-4">
+                                    <li><a href="/gii-site-front/activites" class="flex min-h-11 items-center">Toutes nos activités</a></li>
+                                                                            <li><a href="/gii-site-front/activites/achat-vente-produits-agricoles" class="flex min-h-11 items-center">Achat et vente de produits agricoles</a></li>
+                                                                            <li><a href="/gii-site-front/activites/exportation-tsr" class="flex min-h-11 items-center">Exportation de caoutchouc TSR 10 et TSR 20</a></li>
+                                                                            <li><a href="/gii-site-front/activites/transformation-commercialisation" class="flex min-h-11 items-center">Transformation et commercialisation</a></li>
+                                                                            <li><a href="/gii-site-front/activites/exploitation-agricole" class="flex min-h-11 items-center">Exploitation agricole</a></li>
+                                                                            <li><a href="/gii-site-front/activites/commerce-general" class="flex min-h-11 items-center">Commerce général</a></li>
+                                                                            <li><a href="/gii-site-front/activites/prestations-de-services" class="flex min-h-11 items-center">Prestations de services</a></li>
+                                                                    </ul>
+                            </details>
+                        </li>
+                                                    <li><a href="/gii-site-front/boutique" class="flex min-h-12 items-center border-b border-trait font-bold text-nuit">Boutique</a></li>
+                                                    <li><a href="/gii-site-front/a-propos" class="flex min-h-12 items-center border-b border-trait font-bold text-nuit">À propos</a></li>
+                                                    <li><a href="/gii-site-front/contact" class="flex min-h-12 items-center border-b border-trait font-bold text-nuit">Contact</a></li>
+                                                <li class="py-3"><a href="/gii-site-front/devis" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-vert-fonce bg-vert-fonce text-white hover:border-nuit hover:bg-nuit w-full">Demander un devis</a>
+</li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+        <main id="contenu" tabindex="-1"><section class="sur-nuit relative bg-profond text-white" aria-roledescription="carrousel" aria-label="À la une" data-carousel>
+    <div class="grid" data-track>
+                    <div class="relative col-start-1 row-start-1 flex min-h-[30rem] items-end overflow-hidden lg:min-h-[33rem] lg:items-center "
+                role="group" aria-roledescription="vue" aria-label="1 sur 3" data-slide>
+                                    <img src="/gii-site-front/uploads/accueil/mDtOa1UZ8GRizgygnwoNQgL0xx7Z3xxK-800.webp" srcset="/gii-site-front/uploads/accueil/mDtOa1UZ8GRizgygnwoNQgL0xx7Z3xxK-400.webp 400w, /gii-site-front/uploads/accueil/mDtOa1UZ8GRizgygnwoNQgL0xx7Z3xxK-800.webp 800w, /gii-site-front/uploads/accueil/mDtOa1UZ8GRizgygnwoNQgL0xx7Z3xxK-1600.webp 1600w" sizes="100vw"
+    alt="Blocs de caoutchouc naturel dans des bacs métalliques" width="800" height="600" decoding="async"
+     fetchpriority="high"     class="w-full object-cover absolute inset-0 h-full">
+                                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/65 to-profond/20 lg:bg-linear-to-r lg:from-profond/90 lg:via-profond/55 lg:to-transparent"></div>
+                <div class="conteneur relative pt-16 pb-24">
+                    <div class="max-w-2xl">
+                                            <h1 class="text-4xl font-extrabold text-white md:text-6xl">Caoutchouc naturel TSR 10 et TSR 20</h1>
+                                        <p class="mt-5 max-w-xl text-lg md:text-xl">Indiquez la quantité et la destination : nous préparons votre devis sur mesure.</p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <a href="/gii-site-front/devis" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-or bg-or text-profond hover:border-white hover:bg-white px-8! py-3">Demander un devis</a>
+                                                    <a href="/gii-site-front/boutique" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-white/80 text-white hover:bg-white hover:text-nuit px-8! py-3">Voir nos produits</a>
+                                            </div>
+                    </div>
+                </div>
+            </div>
+                    <div class="relative col-start-1 row-start-1 flex min-h-[30rem] items-end overflow-hidden lg:min-h-[33rem] lg:items-center invisible"
+                role="group" aria-roledescription="vue" aria-label="2 sur 3" data-slide>
+                                    <img src="/gii-site-front/uploads/accueil/H84axG7hi2oUEYeJbpJq606BQdc0WBIx-800.webp" srcset="/gii-site-front/uploads/accueil/H84axG7hi2oUEYeJbpJq606BQdc0WBIx-400.webp 400w, /gii-site-front/uploads/accueil/H84axG7hi2oUEYeJbpJq606BQdc0WBIx-800.webp 800w, /gii-site-front/uploads/accueil/H84axG7hi2oUEYeJbpJq606BQdc0WBIx-1600.webp 1600w" sizes="100vw"
+    alt="Pont-bascule à côté d’une plantation d’hévéas" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full" fetchpriority="low">
+                                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/65 to-profond/20 lg:bg-linear-to-r lg:from-profond/90 lg:via-profond/55 lg:to-transparent"></div>
+                <div class="conteneur relative pt-16 pb-24">
+                    <div class="max-w-2xl">
+                                            <h2 class="text-4xl font-extrabold text-white md:text-6xl">De la plantation à votre commande</h2>
+                                        <p class="mt-5 max-w-xl text-lg md:text-xl">Achat, vente, transformation et exportation de produits agricoles depuis Abidjan.</p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <a href="/gii-site-front/activites" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-or bg-or text-profond hover:border-white hover:bg-white px-8! py-3">Voir nos activités</a>
+                                                    <a href="/gii-site-front/boutique" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-white/80 text-white hover:bg-white hover:text-nuit px-8! py-3">Voir nos produits</a>
+                                            </div>
+                    </div>
+                </div>
+            </div>
+                    <div class="relative col-start-1 row-start-1 flex min-h-[30rem] items-end overflow-hidden lg:min-h-[33rem] lg:items-center invisible"
+                role="group" aria-roledescription="vue" aria-label="3 sur 3" data-slide>
+                                    <img src="/gii-site-front/uploads/accueil/YFRfvIoviboDzyLRcdNJk4lJHeQnoJsV-800.webp" srcset="/gii-site-front/uploads/accueil/YFRfvIoviboDzyLRcdNJk4lJHeQnoJsV-400.webp 400w, /gii-site-front/uploads/accueil/YFRfvIoviboDzyLRcdNJk4lJHeQnoJsV-800.webp 800w, /gii-site-front/uploads/accueil/YFRfvIoviboDzyLRcdNJk4lJHeQnoJsV-1600.webp 1600w" sizes="100vw"
+    alt="Balles de caoutchouc emballées, empilées sous un hangar" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full" fetchpriority="low">
+                                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/65 to-profond/20 lg:bg-linear-to-r lg:from-profond/90 lg:via-profond/55 lg:to-transparent"></div>
+                <div class="conteneur relative pt-16 pb-24">
+                    <div class="max-w-2xl">
+                                            <h2 class="text-4xl font-extrabold text-white md:text-6xl">Nos produits en boutique</h2>
+                                        <p class="mt-5 max-w-xl text-lg md:text-xl">Consultez les produits, puis commandez ou demandez un prix.</p>
+                    <div class="mt-8 flex flex-wrap gap-3">
+                        <a href="/gii-site-front/boutique" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-or bg-or text-profond hover:border-white hover:bg-white px-8! py-3">Voir la boutique</a>
+                                                    <a href="/gii-site-front/boutique" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-white/80 text-white hover:bg-white hover:text-nuit px-8! py-3">Voir nos produits</a>
+                                            </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+                    <div class="conteneur absolute inset-x-0 bottom-4 hidden items-center gap-2 lg:bottom-10" data-controls>
+            <button type="button" data-previous class="grid size-11 cursor-pointer place-items-center rounded-full border border-white/60 bg-profond/40 hover:bg-white hover:text-nuit" aria-label="Vue précédente"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg>
+</button>
+            <div class="flex">
+                                    <button type="button" data-dot class="group grid h-11 min-w-8 cursor-pointer place-items-center" aria-label="Voir la vue 1"  aria-current="true" >
+                        <span class="block size-2.5 rounded-full border border-white transition-all group-aria-[current=true]:w-7 group-aria-[current=true]:border-or group-aria-[current=true]:bg-or"></span>
+                    </button>
+                                    <button type="button" data-dot class="group grid h-11 min-w-8 cursor-pointer place-items-center" aria-label="Voir la vue 2" >
+                        <span class="block size-2.5 rounded-full border border-white transition-all group-aria-[current=true]:w-7 group-aria-[current=true]:border-or group-aria-[current=true]:bg-or"></span>
+                    </button>
+                                    <button type="button" data-dot class="group grid h-11 min-w-8 cursor-pointer place-items-center" aria-label="Voir la vue 3" >
+                        <span class="block size-2.5 rounded-full border border-white transition-all group-aria-[current=true]:w-7 group-aria-[current=true]:border-or group-aria-[current=true]:bg-or"></span>
+                    </button>
+                            </div>
+            <button type="button" data-next class="grid size-11 cursor-pointer place-items-center rounded-full border border-white/60 bg-profond/40 hover:bg-white hover:text-nuit" aria-label="Vue suivante"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+</button>
+            <button type="button" data-pause class="min-h-11 cursor-pointer rounded-full px-3 text-sm font-bold underline">Pause</button>
+        </div>
+    </section>
+    
+    
+    <section aria-label="Comment pouvons-nous vous aider" class="conteneur pt-4 lg:relative lg:z-10 lg:-mt-6 lg:pt-0">
+        <ul class="grid gap-3 md:grid-cols-3">
+                            <li class="feuille group relative overflow-hidden p-6 bg-vert-fonce text-white">
+                    <svg class="absolute -right-8 -bottom-10 size-40" viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+    <path d="M20 180C20 80 80 20 180 20c0 100-60 160-160 160Z" fill="currentColor" fill-opacity=".14" />
+    <path d="M24 176 150 50M62 138V92M62 138h46M94 106V62M94 106h46" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" />
+</svg>
+                    <h2 class="relative text-xl leading-snug font-extrabold text-inherit">Vous achetez du caoutchouc</h2>
+                    <p class="relative mt-2 text-[0.9375rem] leading-normal">TSR 10 ou TSR 20 : tonnage et destination, nous chiffrons.</p>
+                    <a href="/gii-site-front/devis?produit=tsr-10" class="relative mt-4 inline-flex min-h-11 items-center gap-2 font-titre font-bold underline underline-offset-4 after:absolute after:-inset-40">Demander un prix <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+                </li>
+                            <li class="feuille group relative overflow-hidden p-6 bg-or text-profond">
+                    <svg class="absolute -right-8 -bottom-10 size-40" viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+    <path d="M20 180C20 80 80 20 180 20c0 100-60 160-160 160Z" fill="currentColor" fill-opacity=".14" />
+    <path d="M24 176 150 50M62 138V92M62 138h46M94 106V62M94 106h46" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" />
+</svg>
+                    <h2 class="relative text-xl leading-snug font-extrabold text-inherit">Vous avez des produits à proposer</h2>
+                    <p class="relative mt-2 text-[0.9375rem] leading-normal">Producteurs et coopératives : décrivez ce que vous avez.</p>
+                    <a href="/gii-site-front/contact" class="relative mt-4 inline-flex min-h-11 items-center gap-2 font-titre font-bold underline underline-offset-4 after:absolute after:-inset-40">Nous écrire <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+                </li>
+                            <li class="feuille group relative overflow-hidden p-6 bg-bleu text-white">
+                    <svg class="absolute -right-8 -bottom-10 size-40" viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+    <path d="M20 180C20 80 80 20 180 20c0 100-60 160-160 160Z" fill="currentColor" fill-opacity=".14" />
+    <path d="M24 176 150 50M62 138V92M62 138h46M94 106V62M94 106h46" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" />
+</svg>
+                    <h2 class="relative text-xl leading-snug font-extrabold text-inherit">Vous cherchez un produit</h2>
+                    <p class="relative mt-2 text-[0.9375rem] leading-normal">Parcourez le catalogue, commandez ou demandez un prix.</p>
+                    <a href="/gii-site-front/boutique" class="relative mt-4 inline-flex min-h-11 items-center gap-2 font-titre font-bold underline underline-offset-4 after:absolute after:-inset-40">Voir la boutique <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+                </li>
+                    </ul>
+    </section>
+
+    
+    <section class="conteneur grid gap-8 py-12 md:py-16 lg:grid-cols-2 lg:gap-12">
+        <div class="self-center">
+            <h2 class="tricolore text-[1.75rem] font-extrabold md:text-4xl">Votre partenaire à Marcory</h2>
+            <p class="mt-4 text-lg">Global Group Industry International travaille avec les acheteurs, les négociants, les coopératives et les partenaires. Vous décrivez votre besoin, nous répondons par écrit, avec des conditions connues avant votre accord.</p>
+            <p class="mt-4 flex gap-3 text-encre-douce"><svg class="size-5 shrink-0 mt-1 text-vert-fonce" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg>
+ Abidjan, Marcory Centre, rue Sassandra, non loin de l’église Sainte-Thérèse</p>
+            <a href="/gii-site-front/a-propos" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-bleu bg-bleu text-white hover:border-nuit hover:bg-nuit mt-6">Découvrir l’entreprise</a>
+        </div>
+                    <div class="sur-nuit feuille overflow-hidden bg-nuit text-white">
+                                    <img src="/gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-800.webp" srcset="/gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-400.webp 400w, /gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-800.webp 800w, /gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-1600.webp 1600w" sizes="(min-width: 1024px) 50vw, 100vw"
+    alt="Blocs de caoutchouc naturel dans des bacs métalliques" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover aspect-16/8">
+                                <div class="p-6">
+                    <h2 class="text-xl font-extrabold text-white">Nos deux qualités de caoutchouc</h2>
+                    <ul class="mt-4 grid grid-cols-2 gap-3">
+                                                    <li>
+                                <a href="/gii-site-front/boutique/produit/tsr-10" class="feuille-sm flex min-h-16 items-center justify-between gap-2 bg-white px-4 text-nuit hover:bg-or">
+                                    <span class="font-titre text-xl font-extrabold">TSR 10</span> <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                                </a>
+                            </li>
+                                                    <li>
+                                <a href="/gii-site-front/boutique/produit/tsr-20" class="feuille-sm flex min-h-16 items-center justify-between gap-2 bg-white px-4 text-nuit hover:bg-or">
+                                    <span class="font-titre text-xl font-extrabold">TSR 20</span> <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+            </div>
+            </section>
+
+    <section class="bg-brume py-12 md:py-16">
+        <div class="conteneur">
+            <div class="mb-8 grid gap-4 lg:grid-cols-12 lg:items-end lg:gap-10">
+    <h2 class="tricolore text-[1.75rem] leading-tight font-extrabold md:text-4xl lg:col-span-6">Nos activités</h2>
+            <div class="flex flex-col items-start gap-4 lg:col-span-6 lg:flex-row lg:items-end lg:justify-between">
+                            <p class="max-w-md text-encre-douce">Six activités, un même interlocuteur à Abidjan.</p>
+                                        <div class="shrink-0 lg:ml-auto"><a href="/gii-site-front/activites" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-nuit/70 bg-white text-nuit hover:bg-nuit hover:text-white">Tout voir</a></div>
+                    </div>
+    </div>
+            <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    <li class="sur-nuit group feuille relative flex min-h-40 flex-col justify-end overflow-hidden text-white sm:min-h-60  bg-profond">
+                            <img src="/gii-site-front/uploads/activites/WUyDBLpl7qWVRZhkcw65SbhIVS4nOIIc-800.webp" srcset="/gii-site-front/uploads/activites/WUyDBLpl7qWVRZhkcw65SbhIVS4nOIIc-400.webp 400w, /gii-site-front/uploads/activites/WUyDBLpl7qWVRZhkcw65SbhIVS4nOIIc-800.webp 800w, /gii-site-front/uploads/activites/WUyDBLpl7qWVRZhkcw65SbhIVS4nOIIc-1600.webp 1600w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+    alt="" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/55 to-profond/5"></div>
+                        <div class="relative p-5">
+                <h3 class="text-lg leading-snug font-extrabold text-white">
+                    <a href="/gii-site-front/activites/achat-vente-produits-agricoles" class="after:absolute after:inset-0">Achat et vente de produits agricoles</a>
+                </h3>
+                <p class="mt-1.5 line-clamp-2 max-sm:hidden text-[0.9375rem] leading-normal text-white/85">Nous achetons et vendons des produits agricoles, en particulier ceux de l’hévéa.</p>
+                <p class="mt-3 flex items-center gap-2 font-titre text-sm font-bold text-white" aria-hidden="true">Découvrir <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</p>
+            </div>
+        </li>
+                    <li class="sur-nuit group feuille relative flex min-h-40 flex-col justify-end overflow-hidden text-white sm:min-h-60  bg-profond">
+                            <img src="/gii-site-front/uploads/activites/JeaTj7j4cZ8ku2sScVVM35CR71XKzoDn-800.webp" srcset="/gii-site-front/uploads/activites/JeaTj7j4cZ8ku2sScVVM35CR71XKzoDn-400.webp 400w, /gii-site-front/uploads/activites/JeaTj7j4cZ8ku2sScVVM35CR71XKzoDn-800.webp 800w, /gii-site-front/uploads/activites/JeaTj7j4cZ8ku2sScVVM35CR71XKzoDn-1600.webp 1600w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+    alt="" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/55 to-profond/5"></div>
+                        <div class="relative p-5">
+                <h3 class="text-lg leading-snug font-extrabold text-white">
+                    <a href="/gii-site-front/activites/exportation-tsr" class="after:absolute after:inset-0">Exportation de caoutchouc TSR 10 et TSR 20</a>
+                </h3>
+                <p class="mt-1.5 line-clamp-2 max-sm:hidden text-[0.9375rem] leading-normal text-white/85">Caoutchouc naturel techniquement spécifié, proposé sur devis selon votre destination.</p>
+                <p class="mt-3 flex items-center gap-2 font-titre text-sm font-bold text-white" aria-hidden="true">Découvrir <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</p>
+            </div>
+        </li>
+                    <li class="sur-nuit group feuille relative flex min-h-40 flex-col justify-end overflow-hidden text-white sm:min-h-60  bg-profond">
+                            <img src="/gii-site-front/uploads/activites/9ACqJnLtkxrmculsuUkoPHBH1jx1vlS2-800.webp" srcset="/gii-site-front/uploads/activites/9ACqJnLtkxrmculsuUkoPHBH1jx1vlS2-400.webp 400w, /gii-site-front/uploads/activites/9ACqJnLtkxrmculsuUkoPHBH1jx1vlS2-800.webp 800w, /gii-site-front/uploads/activites/9ACqJnLtkxrmculsuUkoPHBH1jx1vlS2-1600.webp 1600w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+    alt="" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/55 to-profond/5"></div>
+                        <div class="relative p-5">
+                <h3 class="text-lg leading-snug font-extrabold text-white">
+                    <a href="/gii-site-front/activites/transformation-commercialisation" class="after:absolute after:inset-0">Transformation et commercialisation</a>
+                </h3>
+                <p class="mt-1.5 line-clamp-2 max-sm:hidden text-[0.9375rem] leading-normal text-white/85">Transformation de produits agricoles et mise en vente.</p>
+                <p class="mt-3 flex items-center gap-2 font-titre text-sm font-bold text-white" aria-hidden="true">Découvrir <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</p>
+            </div>
+        </li>
+                    <li class="sur-nuit group feuille relative flex min-h-40 flex-col justify-end overflow-hidden text-white sm:min-h-60  bg-profond">
+                            <img src="/gii-site-front/uploads/activites/MRNsXQxrOHjpCWI2Gmq9B98UqkmWIQvO-800.webp" srcset="/gii-site-front/uploads/activites/MRNsXQxrOHjpCWI2Gmq9B98UqkmWIQvO-400.webp 400w, /gii-site-front/uploads/activites/MRNsXQxrOHjpCWI2Gmq9B98UqkmWIQvO-800.webp 800w, /gii-site-front/uploads/activites/MRNsXQxrOHjpCWI2Gmq9B98UqkmWIQvO-1600.webp 1600w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+    alt="" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/55 to-profond/5"></div>
+                        <div class="relative p-5">
+                <h3 class="text-lg leading-snug font-extrabold text-white">
+                    <a href="/gii-site-front/activites/exploitation-agricole" class="after:absolute after:inset-0">Exploitation agricole</a>
+                </h3>
+                <p class="mt-1.5 line-clamp-2 max-sm:hidden text-[0.9375rem] leading-normal text-white/85">L’exploitation agricole fait partie de nos activités.</p>
+                <p class="mt-3 flex items-center gap-2 font-titre text-sm font-bold text-white" aria-hidden="true">Découvrir <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</p>
+            </div>
+        </li>
+                    <li class="sur-nuit group feuille relative flex min-h-40 flex-col justify-end overflow-hidden text-white sm:min-h-60  bg-profond">
+                            <img src="/gii-site-front/uploads/activites/ThndpvdiVmrabo71cryg660F7FaWufKu-800.webp" srcset="/gii-site-front/uploads/activites/ThndpvdiVmrabo71cryg660F7FaWufKu-400.webp 400w, /gii-site-front/uploads/activites/ThndpvdiVmrabo71cryg660F7FaWufKu-800.webp 800w, /gii-site-front/uploads/activites/ThndpvdiVmrabo71cryg660F7FaWufKu-1600.webp 1600w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+    alt="" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/55 to-profond/5"></div>
+                        <div class="relative p-5">
+                <h3 class="text-lg leading-snug font-extrabold text-white">
+                    <a href="/gii-site-front/activites/commerce-general" class="after:absolute after:inset-0">Commerce général</a>
+                </h3>
+                <p class="mt-1.5 line-clamp-2 max-sm:hidden text-[0.9375rem] leading-normal text-white/85">Achat et vente de marchandises, au-delà des produits agricoles.</p>
+                <p class="mt-3 flex items-center gap-2 font-titre text-sm font-bold text-white" aria-hidden="true">Découvrir <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</p>
+            </div>
+        </li>
+                    <li class="sur-nuit group feuille relative flex min-h-40 flex-col justify-end overflow-hidden text-white sm:min-h-60 lg:col-span-1 bg-profond">
+                            <img src="/gii-site-front/uploads/activites/y9Coj7rm0rJVAOmZfK8890BiGcm0cYIH-800.webp" srcset="/gii-site-front/uploads/activites/y9Coj7rm0rJVAOmZfK8890BiGcm0cYIH-400.webp 400w, /gii-site-front/uploads/activites/y9Coj7rm0rJVAOmZfK8890BiGcm0cYIH-800.webp 800w, /gii-site-front/uploads/activites/y9Coj7rm0rJVAOmZfK8890BiGcm0cYIH-1600.webp 1600w" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+    alt="" width="800" height="600" decoding="async"
+     loading="lazy"     class="w-full object-cover absolute inset-0 h-full transition-transform duration-500 group-hover:scale-105">
+                <div class="absolute inset-0 bg-linear-to-t from-profond/95 via-profond/55 to-profond/5"></div>
+                        <div class="relative p-5">
+                <h3 class="text-lg leading-snug font-extrabold text-white">
+                    <a href="/gii-site-front/activites/prestations-de-services" class="after:absolute after:inset-0">Prestations de services</a>
+                </h3>
+                <p class="mt-1.5 line-clamp-2 max-sm:hidden text-[0.9375rem] leading-normal text-white/85">Des services aux entreprises et aux partenaires, définis selon le besoin.</p>
+                <p class="mt-3 flex items-center gap-2 font-titre text-sm font-bold text-white" aria-hidden="true">Découvrir <svg class="size-5 shrink-0 size-4 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</p>
+            </div>
+        </li>
+    </ul>
+        </div>
+    </section>
+
+            <section class="conteneur py-12 md:py-16" data-rail>
+            <div class="mb-8 grid gap-4 lg:grid-cols-12 lg:items-end lg:gap-10">
+    <h2 class="tricolore text-[1.75rem] leading-tight font-extrabold md:text-4xl lg:col-span-6">La boutique</h2>
+            <div class="flex flex-col items-start gap-4 lg:col-span-6 lg:flex-row lg:items-end lg:justify-between">
+                            <p class="max-w-md text-encre-douce">Commandez, ou demandez un prix adapté à votre quantité.</p>
+                                        <div class="shrink-0 lg:ml-auto"><div class="flex items-center gap-2">
+                    <div class="hidden gap-2" data-rail-controls>
+                        <button type="button" data-rail-previous class="feuille-sm grid size-11 cursor-pointer place-items-center border border-nuit/40 text-nuit hover:bg-nuit hover:text-white" aria-label="Produits précédents"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 6-6 6 6 6"/></svg>
+</button>
+                        <button type="button" data-rail-next class="feuille-sm grid size-11 cursor-pointer place-items-center border border-nuit/40 text-nuit hover:bg-nuit hover:text-white" aria-label="Produits suivants"><svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg>
+</button>
+                    </div>
+                    <a href="/gii-site-front/boutique" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-nuit/70 bg-white text-nuit hover:bg-nuit hover:text-white">Tout voir</a>
+                </div></div>
+                    </div>
+    </div>
+            <div class="flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-3 *:w-[78%] *:shrink-0 *:snap-start sm:*:w-[45%] lg:*:w-[23.5%]" data-rail-track="data-rail-track" tabindex="0" aria-label="Produits, défilement horizontal">
+                            <article class="group relative flex flex-col">
+    <div class="feuille relative overflow-hidden bg-brume">
+                    <img src="/gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-800.webp" alt="Blocs de caoutchouc naturel dans des bacs métalliques" width="640" height="480"  srcset="/gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-400.webp 400w, /gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-800.webp 800w, /gii-site-front/uploads/produits/m2pW74vzLCXLPOaysgQ1R7XyzAxX9OgY-1600.webp 1600w" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 78vw"   loading="lazy"  decoding="async" class="aspect-4/3 w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <p class="feuille-sm absolute bottom-0 left-0 bg-nuit px-4 py-1.5 font-titre text-xs font-bold text-white">Caoutchouc naturel</p>
+                    </div>
+    <div class="flex flex-1 flex-col px-1 pt-4">
+        <h3 class="text-xl font-extrabold">
+            <a href="/gii-site-front/boutique/produit/tsr-10" class="after:absolute after:inset-0 group-hover:text-bleu">TSR 10</a>
+        </h3>
+                    <p class="mt-1 line-clamp-2 text-[0.9375rem] leading-normal text-encre-douce">Caoutchouc naturel techniquement spécifié (TSR), issu de l’hévéa, de qualité TSR 10. Indiquez-nous la quantité voulue et la destination : nous vous répondons par un devis.</p>
+                <div class="mt-auto flex items-center justify-between gap-3 pt-3">
+            <p class="leading-tight">
+                <span class="block font-titre font-extrabold text-vert-fonce">Prix sur demande</span>
+                 <span class="text-sm text-encre-douce">par tonne</span>             </p>
+            <a href="/gii-site-front/devis?produit=tsr-10" class="feuille-sm relative z-10 inline-flex min-h-11 shrink-0 items-center gap-1 bg-vert-fonce px-4 font-titre text-sm font-bold text-white hover:bg-nuit" aria-label="Demander un devis pour TSR 10">Devis <svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+        </div>
+    </div>
+</article>
+                            <article class="group relative flex flex-col">
+    <div class="feuille relative overflow-hidden bg-brume">
+                    <img src="/gii-site-front/uploads/produits/1AT0927WXr1giU9cBQP60pLywswptnjN-800.webp" alt="Blocs de caoutchouc naturel dans des bacs métalliques" width="640" height="480"  srcset="/gii-site-front/uploads/produits/1AT0927WXr1giU9cBQP60pLywswptnjN-400.webp 400w, /gii-site-front/uploads/produits/1AT0927WXr1giU9cBQP60pLywswptnjN-800.webp 800w, /gii-site-front/uploads/produits/1AT0927WXr1giU9cBQP60pLywswptnjN-1600.webp 1600w" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 78vw"   loading="lazy"  decoding="async" class="aspect-4/3 w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <p class="feuille-sm absolute bottom-0 left-0 bg-nuit px-4 py-1.5 font-titre text-xs font-bold text-white">Caoutchouc naturel</p>
+                    </div>
+    <div class="flex flex-1 flex-col px-1 pt-4">
+        <h3 class="text-xl font-extrabold">
+            <a href="/gii-site-front/boutique/produit/tsr-20" class="after:absolute after:inset-0 group-hover:text-bleu">TSR 20</a>
+        </h3>
+                    <p class="mt-1 line-clamp-2 text-[0.9375rem] leading-normal text-encre-douce">Caoutchouc naturel techniquement spécifié (TSR), issu de l’hévéa, de qualité TSR 20. Indiquez-nous la quantité voulue et la destination : nous vous répondons par un devis.</p>
+                <div class="mt-auto flex items-center justify-between gap-3 pt-3">
+            <p class="leading-tight">
+                <span class="block font-titre font-extrabold text-vert-fonce">Prix sur demande</span>
+                 <span class="text-sm text-encre-douce">par tonne</span>             </p>
+            <a href="/gii-site-front/devis?produit=tsr-20" class="feuille-sm relative z-10 inline-flex min-h-11 shrink-0 items-center gap-1 bg-vert-fonce px-4 font-titre text-sm font-bold text-white hover:bg-nuit" aria-label="Demander un devis pour TSR 20">Devis <svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+        </div>
+    </div>
+</article>
+                            <article class="group relative flex flex-col">
+    <div class="feuille relative overflow-hidden bg-brume">
+                    <img src="/gii-site-front/uploads/produits/R8v4ej1EYJLvsVkDlhdNvNM6YTvpHGFd-800.webp" alt="Tas de caoutchouc brut coagulé" width="640" height="480"  srcset="/gii-site-front/uploads/produits/R8v4ej1EYJLvsVkDlhdNvNM6YTvpHGFd-400.webp 400w, /gii-site-front/uploads/produits/R8v4ej1EYJLvsVkDlhdNvNM6YTvpHGFd-800.webp 800w, /gii-site-front/uploads/produits/R8v4ej1EYJLvsVkDlhdNvNM6YTvpHGFd-1600.webp 1600w" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 78vw"   loading="lazy"  decoding="async" class="aspect-4/3 w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <p class="feuille-sm absolute bottom-0 left-0 bg-nuit px-4 py-1.5 font-titre text-xs font-bold text-white">Caoutchouc naturel</p>
+                            <span class="absolute top-3 right-3 rounded-sm bg-white/95 px-2 py-0.5 text-xs font-bold text-encre-douce">Exemple</span>
+            </div>
+    <div class="flex flex-1 flex-col px-1 pt-4">
+        <h3 class="text-xl font-extrabold">
+            <a href="/gii-site-front/boutique/produit/fonds-de-tasse-dhevea" class="after:absolute after:inset-0 group-hover:text-bleu">Fonds de tasse d’hévéa</a>
+        </h3>
+                <div class="mt-auto flex items-center justify-between gap-3 pt-3">
+            <p class="leading-tight">
+                <span class="block font-titre font-extrabold text-vert-fonce">Prix sur demande</span>
+                 <span class="text-sm text-encre-douce">par tonne</span>             </p>
+            <a href="/gii-site-front/devis?produit=fonds-de-tasse-dhevea" class="feuille-sm relative z-10 inline-flex min-h-11 shrink-0 items-center gap-1 bg-vert-fonce px-4 font-titre text-sm font-bold text-white hover:bg-nuit" aria-label="Demander un devis pour Fonds de tasse d’hévéa">Devis <svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+        </div>
+    </div>
+</article>
+                            <article class="group relative flex flex-col">
+    <div class="feuille relative overflow-hidden bg-brume">
+                    <img src="/gii-site-front/uploads/produits/LSBy3avbZAlNLQq7hDL0VY7UPNRHPaKt-800.webp" alt="Fèves de cacao" width="640" height="480"  srcset="/gii-site-front/uploads/produits/LSBy3avbZAlNLQq7hDL0VY7UPNRHPaKt-400.webp 400w, /gii-site-front/uploads/produits/LSBy3avbZAlNLQq7hDL0VY7UPNRHPaKt-800.webp 800w, /gii-site-front/uploads/produits/LSBy3avbZAlNLQq7hDL0VY7UPNRHPaKt-1600.webp 1600w" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 78vw"   loading="lazy"  decoding="async" class="aspect-4/3 w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <p class="feuille-sm absolute bottom-0 left-0 bg-nuit px-4 py-1.5 font-titre text-xs font-bold text-white">Produits agricoles</p>
+                            <span class="absolute top-3 right-3 rounded-sm bg-white/95 px-2 py-0.5 text-xs font-bold text-encre-douce">Exemple</span>
+            </div>
+    <div class="flex flex-1 flex-col px-1 pt-4">
+        <h3 class="text-xl font-extrabold">
+            <a href="/gii-site-front/boutique/produit/feves-de-cacao" class="after:absolute after:inset-0 group-hover:text-bleu">Fèves de cacao</a>
+        </h3>
+                <div class="mt-auto flex items-center justify-between gap-3 pt-3">
+            <p class="leading-tight">
+                <span class="block font-titre font-extrabold text-vert-fonce">Prix sur demande</span>
+                 <span class="text-sm text-encre-douce">par tonne</span>             </p>
+            <a href="/gii-site-front/devis?produit=feves-de-cacao" class="feuille-sm relative z-10 inline-flex min-h-11 shrink-0 items-center gap-1 bg-vert-fonce px-4 font-titre text-sm font-bold text-white hover:bg-nuit" aria-label="Demander un devis pour Fèves de cacao">Devis <svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+        </div>
+    </div>
+</article>
+                            <article class="group relative flex flex-col">
+    <div class="feuille relative overflow-hidden bg-brume">
+                    <img src="/gii-site-front/uploads/produits/xpEoJVyBQSa8OPtwypyuLJcvs6fpKUBm-800.webp" alt="Noix de cajou" width="640" height="480"  srcset="/gii-site-front/uploads/produits/xpEoJVyBQSa8OPtwypyuLJcvs6fpKUBm-400.webp 400w, /gii-site-front/uploads/produits/xpEoJVyBQSa8OPtwypyuLJcvs6fpKUBm-800.webp 800w, /gii-site-front/uploads/produits/xpEoJVyBQSa8OPtwypyuLJcvs6fpKUBm-1600.webp 1600w" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 78vw"   loading="lazy"  decoding="async" class="aspect-4/3 w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <p class="feuille-sm absolute bottom-0 left-0 bg-nuit px-4 py-1.5 font-titre text-xs font-bold text-white">Produits agricoles</p>
+                            <span class="absolute top-3 right-3 rounded-sm bg-white/95 px-2 py-0.5 text-xs font-bold text-encre-douce">Exemple</span>
+            </div>
+    <div class="flex flex-1 flex-col px-1 pt-4">
+        <h3 class="text-xl font-extrabold">
+            <a href="/gii-site-front/boutique/produit/noix-de-cajou-brutes" class="after:absolute after:inset-0 group-hover:text-bleu">Noix de cajou brutes</a>
+        </h3>
+                <div class="mt-auto flex items-center justify-between gap-3 pt-3">
+            <p class="leading-tight">
+                <span class="block font-titre font-extrabold text-vert-fonce">Prix sur demande</span>
+                 <span class="text-sm text-encre-douce">par tonne</span>             </p>
+            <a href="/gii-site-front/devis?produit=noix-de-cajou-brutes" class="feuille-sm relative z-10 inline-flex min-h-11 shrink-0 items-center gap-1 bg-vert-fonce px-4 font-titre text-sm font-bold text-white hover:bg-nuit" aria-label="Demander un devis pour Noix de cajou brutes">Devis <svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+        </div>
+    </div>
+</article>
+                            <article class="group relative flex flex-col">
+    <div class="feuille relative overflow-hidden bg-brume">
+                    <img src="/gii-site-front/uploads/produits/f4mXPXwUcRN649dryj0U954b9ljJ6EcL-800.webp" alt="Grains de café vert" width="640" height="480"  srcset="/gii-site-front/uploads/produits/f4mXPXwUcRN649dryj0U954b9ljJ6EcL-400.webp 400w, /gii-site-front/uploads/produits/f4mXPXwUcRN649dryj0U954b9ljJ6EcL-800.webp 800w, /gii-site-front/uploads/produits/f4mXPXwUcRN649dryj0U954b9ljJ6EcL-1600.webp 1600w" sizes="(min-width: 1024px) 24vw, (min-width: 640px) 45vw, 78vw"   loading="lazy"  decoding="async" class="aspect-4/3 w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                            <p class="feuille-sm absolute bottom-0 left-0 bg-nuit px-4 py-1.5 font-titre text-xs font-bold text-white">Produits agricoles</p>
+                            <span class="absolute top-3 right-3 rounded-sm bg-white/95 px-2 py-0.5 text-xs font-bold text-encre-douce">Exemple</span>
+            </div>
+    <div class="flex flex-1 flex-col px-1 pt-4">
+        <h3 class="text-xl font-extrabold">
+            <a href="/gii-site-front/boutique/produit/cafe-vert" class="after:absolute after:inset-0 group-hover:text-bleu">Café vert</a>
+        </h3>
+                <div class="mt-auto flex items-center justify-between gap-3 pt-3">
+            <p class="leading-tight">
+                <span class="block font-titre font-extrabold text-vert-fonce">Prix sur demande</span>
+                 <span class="text-sm text-encre-douce">par sac</span>             </p>
+            <a href="/gii-site-front/devis?produit=cafe-vert" class="feuille-sm relative z-10 inline-flex min-h-11 shrink-0 items-center gap-1 bg-vert-fonce px-4 font-titre text-sm font-bold text-white hover:bg-nuit" aria-label="Demander un devis pour Café vert">Devis <svg class="size-5 shrink-0 size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+</a>
+        </div>
+    </div>
+</article>
+    </div>
+        </section>
+    
+    <section class="bg-creme py-12 md:py-16">
+        <div class="conteneur grid gap-10 lg:grid-cols-2 lg:gap-14">
+            <div>
+                <h2 class="tricolore mb-4 text-[1.75rem] font-extrabold md:text-4xl">Comment se passe un devis</h2>
+                <ol class="space-y-1">
+            <li class="flex gap-4 py-3">
+            <span class="feuille-sm grid size-12 shrink-0 place-items-center font-titre text-lg font-extrabold bg-vert-fonce text-white" aria-hidden="true">1</span>
+            <div>
+                <h3 class="font-extrabold">Vous décrivez le besoin</h3>
+                <p class="text-encre-douce">Produit, quantité, destination et échéance.</p>
+            </div>
+        </li>
+            <li class="flex gap-4 py-3">
+            <span class="feuille-sm grid size-12 shrink-0 place-items-center font-titre text-lg font-extrabold bg-or text-profond" aria-hidden="true">2</span>
+            <div>
+                <h3 class="font-extrabold">Nous rédigeons le devis</h3>
+                <p class="text-encre-douce">Lignes, conditions et durée de validité, en PDF.</p>
+            </div>
+        </li>
+            <li class="flex gap-4 py-3">
+            <span class="feuille-sm grid size-12 shrink-0 place-items-center font-titre text-lg font-extrabold bg-bleu text-white" aria-hidden="true">3</span>
+            <div>
+                <h3 class="font-extrabold">Vous répondez en ligne</h3>
+                <p class="text-encre-douce">Accepter, refuser ou demander une modification.</p>
+            </div>
+        </li>
+            <li class="flex gap-4 py-3">
+            <span class="feuille-sm grid size-12 shrink-0 place-items-center font-titre text-lg font-extrabold bg-nuit text-white" aria-hidden="true">4</span>
+            <div>
+                <h3 class="font-extrabold">Vous suivez la commande</h3>
+                <p class="text-encre-douce">Un lien personnel indique où elle en est.</p>
+            </div>
+        </li>
+    </ol>
+            </div>
+            <div>
+                <h2 class="tricolore mb-6 text-[1.75rem] font-extrabold md:text-4xl">Vos questions</h2>
+                <div class="space-y-3">
+            <details class="group carte" name="faq">
+            <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-2 font-titre font-bold text-nuit">
+                Pourquoi certains prix sont « sur demande » ? <svg class="size-5 shrink-0 text-vert-fonce group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="px-5 pb-4 text-encre-douce">Le prix dépend de la quantité, de la destination et des conditions de livraison. Il vous est donné dans un devis écrit.</p>
+        </details>
+            <details class="group carte" name="faq">
+            <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-2 font-titre font-bold text-nuit">
+                Faut-il créer un compte ? <svg class="size-5 shrink-0 text-vert-fonce group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="px-5 pb-4 text-encre-douce">Non. Vous remplissez un formulaire ; le suivi se fait par un lien personnel.</p>
+        </details>
+            <details class="group carte" name="faq">
+            <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-2 font-titre font-bold text-nuit">
+                Comment payer ? <svg class="size-5 shrink-0 text-vert-fonce group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="px-5 pb-4 text-encre-douce">Aucun paiement n’est fait sur le site. Le mode de règlement est convenu avec nous.</p>
+        </details>
+            <details class="group carte" name="faq">
+            <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-2 font-titre font-bold text-nuit">
+                Que faut-il indiquer dans une demande ? <svg class="size-5 shrink-0 text-vert-fonce group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="px-5 pb-4 text-encre-douce">Le produit, la quantité, le pays et la ville de destination, et si possible votre échéance. Vous pouvez joindre un document.</p>
+        </details>
+            <details class="group carte" name="faq">
+            <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 px-5 py-2 font-titre font-bold text-nuit">
+                Puis-je modifier un devis reçu ? <svg class="size-5 shrink-0 text-vert-fonce group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="px-5 pb-4 text-encre-douce">Oui : depuis le lien du devis, demandez une modification. Vous pouvez aussi l’accepter ou le refuser.</p>
+        </details>
+    </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="conteneur py-12">
+    <div class="sur-nuit feuille relative overflow-hidden bg-vert-fonce px-6 py-10 text-white md:px-12">
+        <svg class="absolute -top-10 -right-6 size-64 text-white" viewBox="0 0 200 200" fill="none" aria-hidden="true" focusable="false">
+    <path d="M20 180C20 80 80 20 180 20c0 100-60 160-160 160Z" fill="currentColor" fill-opacity=".14" />
+    <path d="M24 176 150 50M62 138V92M62 138h46M94 106V62M94 106h46" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-linecap="round" />
+</svg>
+        <div class="relative flex flex-col items-start gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <div class="max-w-xl">
+                <h2 class="text-2xl font-extrabold text-white md:text-3xl">Besoin d’un prix ou d’un devis ?</h2>
+                <p class="mt-2 text-white/90">Produit, quantité, destination : trois informations suffisent pour commencer.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <a href="/gii-site-front/devis" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-or bg-or text-profond hover:border-white hover:bg-white px-8! py-3">Demander un devis</a>
+                <a href="/gii-site-front/contact" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-white/80 text-white hover:bg-white hover:text-nuit px-8! py-3">Nous contacter</a>
+                            </div>
+        </div>
+    </div>
+</section></main>
+        <footer class="sur-nuit bg-profond text-white">
+    <div class="conteneur grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+            <a href="/gii-site-front" class="group flex min-h-11 shrink-0 items-center gap-2 sm:gap-3">
+    <span class="grid size-11 shrink-0 place-items-center rounded-full font-titre text-base font-extrabold tracking-tight bg-white" aria-hidden="true">
+        <span><span class="text-vert-fonce">2</span><span class="text-nuit">GI</span></span>
+    </span>
+    <span class="font-titre leading-tight">
+        <span class="block text-[0.9375rem] font-extrabold sm:text-lg text-white">Global Group</span>
+        <span class="block text-[0.5625rem] font-bold tracking-wide uppercase sm:text-[0.6875rem] sm:tracking-wider text-or">Industry International</span>
+    </span>
+</a>
+            <p class="mt-4 text-white/85">Produits agricoles, caoutchouc naturel, commerce et services.</p>
+            <address class="mt-4 flex gap-3 text-white/85 not-italic">
+                <svg class="size-5 shrink-0 mt-1 size-5 text-or" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-6.1 7-11.5a7 7 0 1 0-14 0C5 14.9 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></svg>
+                <span>Abidjan, Marcory Centre, rue Sassandra, non loin de l’église Sainte-Thérèse</span>
+            </address>
+                    </div>
+
+        <nav aria-labelledby="pied-activites">
+            <h2 id="pied-activites" class="surtitre mb-3 text-or!">Nos activités</h2>
+            <ul>
+                                    <li><a href="/gii-site-front/activites/achat-vente-produits-agricoles" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Achat et vente de produits agricoles</a></li>
+                                    <li><a href="/gii-site-front/activites/exportation-tsr" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Exportation de caoutchouc TSR 10 et TSR 20</a></li>
+                                    <li><a href="/gii-site-front/activites/transformation-commercialisation" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Transformation et commercialisation</a></li>
+                                    <li><a href="/gii-site-front/activites/exploitation-agricole" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Exploitation agricole</a></li>
+                                    <li><a href="/gii-site-front/activites/commerce-general" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Commerce général</a></li>
+                                    <li><a href="/gii-site-front/activites/prestations-de-services" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Prestations de services</a></li>
+                            </ul>
+        </nav>
+
+        <nav aria-labelledby="pied-entreprise">
+            <h2 id="pied-entreprise" class="surtitre mb-3 text-or!">Le site</h2>
+            <ul>
+                                    <li><a href="/gii-site-front/boutique" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Boutique</a></li>
+                                    <li><a href="/gii-site-front/devis" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Demander un devis</a></li>
+                                    <li><a href="/gii-site-front/a-propos" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">À propos</a></li>
+                                    <li><a href="/gii-site-front/contact" class="flex min-h-11 items-center py-1 leading-snug text-white/85 hover:text-or hover:underline">Contact</a></li>
+                            </ul>
+        </nav>
+
+        <div>
+            <h2 class="surtitre mb-3 text-or!">Nous joindre</h2>
+            <p class="text-white/85">Pour un prix ou une disponibilité, écrivez-nous ou demandez un devis.</p>
+                                    <div class="mt-4 flex flex-wrap gap-3">
+                <a href="/gii-site-front/devis" class="inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-full border-2 px-6 py-2 text-center font-titre text-[0.9375rem] font-bold transition-colors border-or bg-or text-profond hover:border-white hover:bg-white">Demander un devis</a>
+                            </div>
+        </div>
+    </div>
+    <div class="conteneur flex flex-col gap-2 border-t border-white/15 py-4 text-sm text-white/80 lg:flex-row lg:items-center lg:justify-between">
+        <p>© 2026 Global Group Industry International</p>
+        <ul class="flex flex-wrap gap-x-6">
+                            <li><a href="/gii-site-front/mentions-legales" class="inline-flex min-h-11 items-center hover:underline">Mentions légales</a></li>
+                            <li><a href="/gii-site-front/politique-de-confidentialite" class="inline-flex min-h-11 items-center hover:underline">Politique de confidentialité</a></li>
+                            <li><a href="/gii-site-front/conditions-de-vente" class="inline-flex min-h-11 items-center hover:underline">Conditions de vente</a></li>
+                            <li><a href="/gii-site-front/gerer-les-cookies" class="inline-flex min-h-11 items-center hover:underline">Gérer les cookies</a></li>
+                    </ul>
+    </div>
+</footer>
+                                            <script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":["Organization","LocalBusiness"],"@id":"\/gii-site-front#entreprise","name":"Global Group Industry International","url":"\/gii-site-front","logo":"\/gii-site-front\/images\/logo-gii.jpg","address":{"@type":"PostalAddress","streetAddress":"Abidjan, Marcory Centre, rue Sassandra, non loin de l’église Sainte-Thérèse","addressLocality":"Abidjan","addressCountry":"CI"}}</script>
+            </body>
+</html>

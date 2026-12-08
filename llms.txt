@@ -1,0 +1,19 @@
+# Global Group Industry International
+
+> Entreprise établie à Abidjan (Marcory) : produits agricoles, caoutchouc naturel TSR 10 et TSR 20, commerce et services. Aucun paiement en ligne.
+
+Adresse : Abidjan, Marcory Centre, rue Sassandra, non loin de l’église Sainte-Thérèse
+
+## Activités
+- [Achat et vente de produits agricoles](http://127.0.0.1:8765/activites/achat-vente-produits-agricoles): Nous achetons et vendons des produits agricoles, en particulier ceux de l’hévéa.
+- [Exportation de caoutchouc TSR 10 et TSR 20](http://127.0.0.1:8765/activites/exportation-tsr): Caoutchouc naturel techniquement spécifié, proposé sur devis selon votre destination.
+- [Transformation et commercialisation](http://127.0.0.1:8765/activites/transformation-commercialisation): Transformation de produits agricoles et mise en vente.
+- [Exploitation agricole](http://127.0.0.1:8765/activites/exploitation-agricole): L’exploitation agricole fait partie de nos activités.
+- [Commerce général](http://127.0.0.1:8765/activites/commerce-general): Achat et vente de marchandises, au-delà des produits agricoles.
+- [Prestations de services](http://127.0.0.1:8765/activites/prestations-de-services): Des services aux entreprises et aux partenaires, définis selon le besoin.
+
+## Pages utiles
+- [Boutique](http://127.0.0.1:8765/boutique): les produits proposés
+- [Demander un devis](http://127.0.0.1:8765/devis): formulaire, réponse écrite
+- [Contact](http://127.0.0.1:8765/contact)
+- [Catalogue au format JSON](http://127.0.0.1:8765/catalogue.json): produits publiés, par pages
